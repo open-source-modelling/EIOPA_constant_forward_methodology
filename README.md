@@ -1,6 +1,7 @@
 # EIOPA risk-free rate extrapolation in Python
 
 [![Tests](https://github.com/open-source-modelling/EIOPA_constant_forward_methodology/actions/workflows/tests.yml/badge.svg)](https://github.com/open-source-modelling/EIOPA_constant_forward_methodology/actions/workflows/tests.yml)
+[![PyPI version](https://badgen.net/pypi/v/eiopa-rfr)](https://pypi.org/project/eiopa-rfr/)
 
 A transparent Python implementation of EIOPA's new method for deriving the Solvency II basic
 risk-free interest rate term structure from swap rates or government bond zero rates:
